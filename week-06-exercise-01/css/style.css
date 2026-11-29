@@ -113,7 +113,7 @@ code {
   top: 0;
   left: 0;
   right: 0;
-  background-color: #333333;
+  background-color: #0069b9cc;
   padding: 0 32px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   z-index: 1000;
@@ -140,7 +140,7 @@ code {
 }
 
 .nav-horizontal a:hover {
-  color: #0066CC;
+  color: #b6f0e6;
 }
 
 .nav-horizontal+main {
