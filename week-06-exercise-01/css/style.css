@@ -147,15 +147,42 @@ code {
   margin-top: 80px;
 }
 
-.nav-custom {}
+body:has(.nav-custom) {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
 
-.nav-custom ul {}
+.nav-custom {
+  width: 100%;
+  margin-bottom: 24px;
+}
 
-.nav-custom li {}
+.nav-custom ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+}
 
-.nav-custom a {}
+.nav-custom li {
+margin: 0;  
+}
 
-.nav-custom a:hover {}
+.nav-custom a {
+display: block;
+  padding: 6px 16px;
+  text-decoration: none;
+  border: 2px solid #188478;
+  border-radius: 999px;
+}
+
+.nav-custom a:hover {
+background-color: #075e68;
+  color: #ffffff;  
+}
 
 @media (width >=480px) {}
 
